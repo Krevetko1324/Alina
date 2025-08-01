@@ -116,21 +116,33 @@ public class Main {
         double paydayAfterBonuseOne = Mary / OnePercent * TenPercent;
         double paydayAfterBonuseTwo = Denis / OnePercent * TenPercent;
         double paydayAfterBonuseThree = Cris / OnePercent * TenPercent;
-        double Raznitsa1 = Mary - paydayAfterBonuseOne;
-        double Raznitsa2 = Denis - paydayAfterBonuseTwo;;
-        double Raznitsa3 = Cris - paydayAfterBonuseOne;;
+
         System.out.println(GREEN);
-        System.out.println("Marys payday after upd : " + " " + RESET + paydayAfterBonuseOne );
+        System.out.println("Marys povishena na  : " + " " + RESET + paydayAfterBonuseOne + "rubbles");
         System.out.println(PURPLE);
-        System.out.println("Denis payday after upd : " + " " + RESET + paydayAfterBonuseTwo);
+        System.out.println("Denis payday povishen na : " + " " + RESET + paydayAfterBonuseTwo + "rubbles");
         System.out.println(CYAN);
-        System.out.println("Cris payday after upd : " + " " + RESET + paydayAfterBonuseThree);
+        System.out.println("Cris payday povishen na : " + " " + RESET + paydayAfterBonuseThree + "rubbles");
+        double MaryAfterUp = Mary + paydayAfterBonuseOne;
+        double DenAfterUp = Denis + paydayAfterBonuseTwo;
+        double CrisAfterUp = Cris + paydayAfterBonuseThree;
+        double Raznitsa1 = MaryAfterUp - Mary;
+        double Raznitsa2 = DenAfterUp - Denis;
+
+        double Raznitsa3 = CrisAfterUp - Cris;
+
+        System.out.println(YELLOW + "Mary payday : " + RESET + MaryAfterUp);
+        System.out.println(GREEN + "Den payday : " + RESET + DenAfterUp);
+        System.out.println(CYAN + "Cris payday : " + RESET + CrisAfterUp);
         System.out.println(YELLOW);
-        System.out.println("Marys payday Raznitsa : " + " " + RESET + Raznitsa1 );
+        System.out.println("Marys payday Raznitsa : " + " " + RESET + Raznitsa1);
         System.out.println(RED);
-        System.out.println("Denis payday Raznitsa : " + " " + RESET + Raznitsa2 );
+        System.out.println("Denis payday Raznitsa : " + " " + RESET + Raznitsa2);
         System.out.println(BLUE);
-        System.out.println("Cris payday Raznitsa : " + " " + RESET + Raznitsa3 );
+        System.out.println("Cris payday Raznitsa : " + " " + RESET + Raznitsa3);
+
+        System.out.println(RED + "Quest *9*" + RESET);
+        //Quest *9*
 
 
 
