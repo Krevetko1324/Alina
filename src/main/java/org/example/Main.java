@@ -10,24 +10,25 @@ public class Main {
     public static void main(String[] args) {
         System.out.println(RED + "Quest *1*" + RESET);
         //Quest *1*
-        //int a = 10;
-        //byte b = 11;
-        //short c = 22;
+        int ass = 10;
+        byte bita = 11;
+        short shortiki = 22;
         long d = 55;
         float e = 33F;
-        //double f = 34;
-        //char g = '3';
+        double off = 34;
+        char guy = '3';
         boolean h = true;
-        //System.out.println("int a = " + a );
-        //System.out.println("byte b = " + b);
-        //System.out.println("short c = " + c);
+        System.out.println("int a = " + ass);
+        System.out.println("byte b = " + bita);
+        System.out.println("short c = " + shortiki);
         System.out.println("long d = " + d);
         System.out.println("float e = " + e);
-        //System.out.println("double f = " + f);
-        //System.out.println("char g = " + g);
+        System.out.println("double f = " + off);
+        System.out.println("char g = " + guy);
         System.out.println("boolean = " + h);
 
-        System.out.println(CYAN + "Quest *2* " + RESET); //Quest *2*
+        System.out.println(CYAN + "Quest *2* " + RESET);
+        //Quest *2*
         double f = 27.12;
         long g = 987678965549l;
         System.out.println(g);
@@ -102,6 +103,37 @@ public class Main {
         System.out.println("При потере 500 грамм в день потребуется дней: " + RESET + daysFor500g);
         System.out.println(GREEN);
         System.out.println("Среднее количество дней для похудения: " + RESET + averageDays);
+
+        System.out.println(CYAN + "Quest *8* " + RESET);
+        //Quest *8*
+
+        double Mary, Denis, Cris;
+        Mary = 67760;
+        Denis = 83690;
+        Cris = 76230;
+        double OnePercent = 100;
+        double TenPercent = 10;
+        double paydayAfterBonuseOne = Mary / OnePercent * TenPercent;
+        double paydayAfterBonuseTwo = Denis / OnePercent * TenPercent;
+        double paydayAfterBonuseThree = Cris / OnePercent * TenPercent;
+        double Raznitsa1 = Mary - paydayAfterBonuseOne;
+        double Raznitsa2 = Denis - paydayAfterBonuseTwo;;
+        double Raznitsa3 = Cris - paydayAfterBonuseOne;;
+        System.out.println(GREEN);
+        System.out.println("Marys payday after upd : " + " " + RESET + paydayAfterBonuseOne );
+        System.out.println(PURPLE);
+        System.out.println("Denis payday after upd : " + " " + RESET + paydayAfterBonuseTwo);
+        System.out.println(CYAN);
+        System.out.println("Cris payday after upd : " + " " + RESET + paydayAfterBonuseThree);
+        System.out.println(YELLOW);
+        System.out.println("Marys payday Raznitsa : " + " " + RESET + Raznitsa1 );
+        System.out.println(RED);
+        System.out.println("Denis payday Raznitsa : " + " " + RESET + Raznitsa2 );
+        System.out.println(BLUE);
+        System.out.println("Cris payday Raznitsa : " + " " + RESET + Raznitsa3 );
+
+
+
 
     }
 }
