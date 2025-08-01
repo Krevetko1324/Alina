@@ -73,6 +73,35 @@ public class Main {
         int colorQuanityBlack = sumOfClasses * brown;
         System.out.println("colorQuanityBlack = " + RESET + colorQuanityBlack);
 
+        System.out.println(RED + "Quest *6*" + RESET);
+        //Quest *6*
+        int bananasWeight = 5 * 80;
+        int milkWeight = 200 * 105 / 100;  // 200 мл * (105 г / 100 мл)
+        int iceCreamWeight = 2 * 100;
+        int eggsWeight = 4 * 70;
+
+        System.out.println(YELLOW);
+        int totalGrams = bananasWeight + milkWeight + iceCreamWeight + eggsWeight;
+        double totalKilograms = totalGrams / 1000.0;
+        System.out.println("Общий вес завтрака:");
+        System.out.println(totalGrams + " грамм");
+        System.out.println(totalKilograms + " килограмм");
+        System.out.println(RESET);
+
+        System.out.println(GREEN + "Quest *7*" + RESET);
+        //Quest *7*
+        double totalWeightToLose = 7.0; // кг
+        double dailyLoss1 = 0.250; // 250 грамм в день (в кг)
+        double dailyLoss2 = 0.500; // 500 грамм в день (в кг)
+        int daysFor250g = (int) Math.ceil(totalWeightToLose / dailyLoss1);
+        int daysFor500g = (int) Math.ceil(totalWeightToLose / dailyLoss2);
+        double averageDays = (daysFor250g + daysFor500g) / 2.0;
+        System.out.println(YELLOW);
+        System.out.println("При потере 250 грамм в день потребуется дней: " + RESET + daysFor250g);
+        System.out.println(CYAN);
+        System.out.println("При потере 500 грамм в день потребуется дней: " + RESET + daysFor500g);
+        System.out.println(GREEN);
+        System.out.println("Среднее количество дней для похудения: " + RESET + averageDays);
 
     }
 }
